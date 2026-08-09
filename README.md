@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  Second-year Web Development student at the Lebanese University .
+  third-year Web Development student at the Lebanese University .
   <br>
   Passionate about frontend development, creating responsive web applications,
   and continuously improving my technical skills through projects and learning.
